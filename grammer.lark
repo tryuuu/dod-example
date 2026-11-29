@@ -1,0 +1,13 @@
+?start: expr
+?expr: expr ADD_OP term -> binary
+     | term
+?term: term MUL_OP atom -> binary
+     | atom
+?atom: NUMBER          -> number
+     | "(" expr ")"
+
+ADD_OP: "+" | "-"
+MUL_OP: "*" | "/"
+%import common.NUMBER
+%import common.WS
+%ignore WS
