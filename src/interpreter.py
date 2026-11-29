@@ -30,12 +30,11 @@ class ASTBuilder(Transformer):
         return BinaryOp(left, str(op), right)
 
 grammar = Path(__file__).with_name("grammer.lark").read_text(encoding="utf-8")
-parser = Lark(grammar, parser="lalr")
+parser = Lark(grammar, parser="lalr", transformer=ASTBuilder())
 
 
 def parse(source: str) -> Node:
-    tree = parser.parse(source)
-    return ASTBuilder().transform(tree)
+    return parser.parse(source)
 
 
 class Interpreter:

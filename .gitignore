@@ -4,5 +4,9 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .DS_Store
-/memory_results.json
-/memory_small_results.json
+/benchmark/memory_results.json
+/benchmark/memory_small_results.json
+/benchmark/benchmark_comparison.png
+/benchmark/benchmark_comparison.svg
+/benchmark/profile_results/
+/benchmark/ast_profile_results/

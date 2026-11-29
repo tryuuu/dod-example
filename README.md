@@ -11,14 +11,22 @@ pip install -r requirements.txt
 ## Run
 
 ```sh
-python interpreter.py '1+2*3'
-python array_interpreter.py '1+2*3'
+python src/interpreter.py '1+2*3'
+python src/array_interpreter.py '1+2*3'
 ```
 
 Omit the expression for interactive mode. Enter `exit` or `quit` to stop.
 
-## Memory benchmark
+## Benchmark
 
 ```sh
-python benchmark_memory.py
+pip install -r benchmark/requirements.txt
+python benchmark/benchmark_memory.py
+python benchmark/plot_benchmark.py
+```
+
+## Profile
+
+```sh
+python benchmark/profile_interpreter.py
 ```
